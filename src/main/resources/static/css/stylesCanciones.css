@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    background-color:#F7EFE2;
+}
+.container{
+    width: 70%;
+    margin: 0 auto;
+    padding: 0;     
+}
+
+.nav_principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #acbebe;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+    padding: 2rem 6rem;
+    text-align: center;
+}
+.nav_principal button{
+  background-color: white;
+  border: 2px solid #422800;
+  border-radius: 30px;
+  box-shadow: #422800 4px 4px 0 0;
+  color: #422800;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 0 18px;
+  line-height: 50px;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.nav_principal button:hover{
+   background-color: #20232a;
+   color: white;
+}
+.titulo_principal{
+    color: white;
+    font-size: 50px;
+    padding: 1rem; 
+}
+.container .titulo_secundario{
+    background-color: #20232a;
+    color: #fbeee0;
+    text-align: center;
+    padding: 1rem;
+}
+
+.tabla-canciones {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 16px;
+}
+
+.tabla-canciones thead {
+    background-color: #a01d26;
+    color: white;
+}
+
+.tabla-canciones th, 
+.tabla-canciones td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-canciones tr:hover {
+    background-color: #f3f3f3;
+}
+
+.acciones {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.detalles { background-color: #2c4a52; }
+.detalles:hover { background-color: #4d8291; }
+
+.editar { background-color: #acbebe; color: black; }
+.editar:hover { background-color: white; }
+
+.eliminar { background-color: #a01d26; }
+.eliminar:hover { background-color: #c0392b; }
+
+.volver { background-color: #a01d26; }
+.volver:hover { background-color: #c0392b; }
+
+.tabla-detalle {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 16px;
+}
+.tabla-detalle th, 
+.tabla-detalle td {
+    padding: 12px 16px;
+    border-bottom: 2px solid #ddd;
+}
+
+.container a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+.form_general label{
+    width: 150px;
+    font-size: 20px;
+    color: #422800;
+}
+.form_general input{
+    width: 100%;
+    padding: 5px;
+    font-size: 20px;
+    border: 1px solid #acbebe;
+    border-radius: 10px;
+}
+.error-msg {
+    color: red; 
+    font-size: 14px; 
+    margin: 20px 0; 
+    display: block; 
+    text-align: end;
+}
+
+.form_position {
+    display: flex;
+    align-items: center;
+    margin:20px 0; 
+    gap: 20px; 
+}
+
