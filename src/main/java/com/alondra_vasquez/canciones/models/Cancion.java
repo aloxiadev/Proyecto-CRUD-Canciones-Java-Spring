@@ -9,6 +9,8 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 import jakarta.persistence.Table;
@@ -29,9 +31,9 @@ public class Cancion {
     @Size(min = 5, message="Nombre de canción debe contener entre 2 y 30 caracteres")
     private String titulo;
 
-    @NotNull(message = "Este campo es obligatorio")
-    @Size(min = 3, message="Artista o grupo debe contener mínimo 3 caracteres")
-    private String artista;
+    @ManyToOne
+    @JoinColumn(name = "id_artista")
+    private Artista artista;
 
     @NotNull(message = "Este campo es obligatorio")
     @Size(min = 3, message="Album debe contener mínimo 3 caracteres")
@@ -74,11 +76,11 @@ public class Cancion {
         this.titulo = titulo;
     }
 
-    public String getArtista() {
+    public Artista getArtista() {
         return artista;
     }
 
-    public void setArtista(String artista) {
+    public void setArtista(Artista artista) {
         this.artista = artista;
     }
 

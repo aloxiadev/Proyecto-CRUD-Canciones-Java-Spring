@@ -136,7 +136,7 @@ body{
     font-size: 20px;
     color: #422800;
 }
-.form_general input{
+.form_general input, select{
     width: 100%;
     padding: 5px;
     font-size: 20px;
